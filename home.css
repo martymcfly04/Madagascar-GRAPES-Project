@@ -1,0 +1,90 @@
+body {
+  background-image: url('madagascar_flag.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+h1 {
+  font-family: "Comic Sans MS";
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+  border-style: double;
+  border-color: lime;
+  border-width: thick;
+  justify-content: center;
+  font-size: 40px;
+}
+
+h2 {
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+  font-size: 30px;
+
+}
+
+p {
+  color: mintcream;
+  font-family: "Comic Sans MS";
+  font-size: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  border-style: dashed;
+  justify-content: center;
+  text-align: center;
+}
+
+heading {
+  color: mintcream;
+  font-family: "Comic Sans MS";
+  font-size: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+}
+
+
+ul {
+  border-style: double;
+  border-width: 5px;
+  border-color: mintcream;
+}
+
+
+li {
+  color: mintcream;
+  font-family: "Comic Sans MS";
+  font-size: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+img {
+  border: 10px groove yellow;
+  display: block; 
+  width: 500px;
+  height: auto;
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+a:link {
+  color: mintcream;
+  font-size: 20px;
+  text-decoration: none;
+  display: flex;           
+  justify-content: center;
+}
+
+a:hover {
+  font-size: 30px;
+}
+
+.page-img img{
+  width: 50%;
+}
+.page-img ul{
+  border-style: ridge;
+}
